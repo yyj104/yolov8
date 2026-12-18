@@ -1,0 +1,13 @@
+# 数据集配置（415 张 / 729 个框，三类别）
+# 类别索引必须与 results/best.pt 一致：0=person 1=building 2=crack
+#
+# path 使用相对仓库根目录的路径，src/train.py 会自动把它转成绝对路径再交给 ultralytics，
+# 因此换机器时只需要把数据集放到仓库下的 datasets/ 目录，或修改这里的 path。
+path: datasets
+train: images/train
+val: images/val
+
+names:
+  0: person
+  1: building
+  2: crack

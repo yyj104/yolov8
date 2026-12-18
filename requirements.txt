@@ -1,0 +1,11 @@
+# 训练与推理环境（CPU 可跑，无需显卡）
+# 实测版本：ultralytics 8.4.183 + torch 2.14.1+cpu + Python 3.13
+ultralytics>=8.0.0
+torch>=2.0.0
+opencv-python>=4.5.0
+numpy>=1.21.0
+pillow>=9.0.0
+pyyaml>=6.0
+
+# 板端（K230）不在这台机器上装包，板端使用 CanMV 固件自带的 libs，
+# 详见 k230/README-K230.md

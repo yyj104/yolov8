@@ -49,8 +49,8 @@ datasets/
 ## 2. 快速开始
 
 ```bash
-git clone <your-repo-url>
-cd yolov8_abandoned_k230
+git clone https://github.com/yyj104/yolov8.git
+cd yolov8
 pip install -r requirements.txt
 ```
 
@@ -134,7 +134,8 @@ yolov8_abandoned_k230/
 ## 7. 相关材料
 
 - 实验数据（Word，与本文档同口径）：`docs/实验数据.docx`
-- 在线展示页：（待填）
+- 仓库地址：https://github.com/yyj104/yolov8
+- 在线展示页：整理中，发布后在此更新
 
 > 申报书与工作流说明仍是早期 216 张数据集口径（含已弃用的旧标注），为保证仓库内数字一致，
 > 未随本次提交，待按 415 张口径重做后再补入。
